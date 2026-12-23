@@ -6,6 +6,10 @@ manual de voz**: `templates-npm/CLAUDE.md` — tom, ban-list de linguagem e
 ética OAB valem aqui integralmente. Este overlay soma as regras próprias do
 site. Em conflito, os ADRs do `templates-npm` (docs/adr/) prevalecem.
 
+## Antes de alterar: consultar a FILA
+
+Antes de qualquer alteração neste repositório, buscar o assunto na pasta FILA do Drive do responsável e nos PRs abertos. Se houver algo em aberto, prosseguir daí, sem abrir frente paralela. Alteração que ficar pela metade é registrada lá. Sem acesso ao Drive, avisar o responsável antes de alterar. Consulta sem alteração dispensa.
+
 ## 1. Identidade visual (ADR-006/007/008)
 
 - **Tokens**: `assets/css/tokens.css` é a única origem de cor, família e
